@@ -1,0 +1,13 @@
+.idea/
+workspace.xml
+shelf/
+.vscode/
+out/
+build/
+target/
+*.class
+*.log
+httpRequests/
+dataSources/
+dataSources.local.xml
+.DS_Store
