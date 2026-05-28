@@ -1,0 +1,15 @@
+import java.awt.*;
+import java.applet.*;
+import java.net.*;
+
+public class cbase extends Applet {
+    public void paint(Graphics g) {
+        // Displaying the Document Base
+        URL documentBase = getDocumentBase();
+        g.drawString("Document Base: " + documentBase, 20, 50);
+
+        // Displaying the Code Base
+        URL codeBase = getCodeBase();
+        g.drawString("Code Base: " + codeBase, 20, 70);
+    }
+}
